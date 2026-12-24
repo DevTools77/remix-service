@@ -34,7 +34,7 @@
     "express": "^5.3.0",
     "follow-redirects": "^1.16.3",
     "ftp": "^0.3.10",
-    "html-entities": "^2.5.2",
+    "html-entities": "^2.6.1",
     "iconv-lite": "^0.7.3",
     "mime-types": "^3.0.2",
     "newsie": "1.2.3",
