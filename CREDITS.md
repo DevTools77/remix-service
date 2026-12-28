@@ -1,4 +1,4 @@
-The following people have helped contribute towards making minisrv what it is today:
+The following people have helped contribute towards making WebTV-Remix what it is today:
 
 - [eMac](https://github.com/wtvemac) - Lzpf and Encryption code
 - [MattMan69](https://github.com/GraspYonOx) - Templates and resources, testing
