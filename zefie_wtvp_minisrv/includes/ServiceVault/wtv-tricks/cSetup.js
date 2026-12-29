@@ -101,18 +101,18 @@ Content-Type: text/html`
 					document.connect.port.value="1615"
                     document.message.msg.value="This is zefie's public minisrv, for those who want the vanilla minisrv experience."
 					break;
-				case "local":
-                    document.runBy.runByName.value="     You"
-					document.connect.machine.value="127.0.0.1"
-					document.connect.port.value="1615"
-					document.message.msg.value="Connect to your server via localhost. Localhost refers to the computer that you are on that is running your server."
-					break;
 				case "jarhead":
                     document.runBy.runByName.value="   HIDEN"
 					document.connect.machine.value="31.97.100.150"
 					document.connect.port.value="1615"
 					document.message.msg.value="WebTV Redialed, for those who want a more original WebTV experience."
                     break;
+				case "local":
+                    document.runBy.runByName.value="     You"
+					document.connect.machine.value="127.0.0.1"
+					document.connect.port.value="1615"
+					document.message.msg.value="Connect to your server via localhost. Localhost refers to the computer that you are on that is running your server."
+					break;
 				case "other":
                     document.runBy.runByName.value="     ???"
 					document.message.msg.value="Your custom service."
