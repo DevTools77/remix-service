@@ -35,7 +35,7 @@
     "follow-redirects": "^1.16.3",
     "ftp": "^0.3.10",
     "html-entities": "^2.6.3",
-    "iconv-lite": "^0.7.3",
+    "iconv-lite": "^1.1.0",
     "mime-types": "^3.0.2",
     "newsie": "1.2.3",
     "nntp-server-zefie": "^3.1.0",
